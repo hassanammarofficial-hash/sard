@@ -89,9 +89,9 @@ Sard covers the end-to-end product design process, starting from defining the vi
 
 ---
 
-## 📅 Project Plan — 5 Weeks
+## 📅 Project Timeline
 
-_To be added._
+**Started:** 20 September 2026
 
 ---
 
