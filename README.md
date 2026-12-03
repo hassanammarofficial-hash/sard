@@ -54,7 +54,7 @@ The app addresses the challenge of **content overload** and the difficulty of fi
 [![Figma design](https://img.shields.io/badge/Figma-Design_File-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/e7Ah4e7X7zo2uCqNeIpS5i/Sard-show?node-id=0-1)
 [![Prototype](https://img.shields.io/badge/Prototype-Try_it-A259FF?style=for-the-badge&logo=figma&logoColor=white)](#)
 [![Landing page](https://img.shields.io/badge/Landing_Page-Visit-FF501B?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
-[![Presentation](https://img.shields.io/badge/Presentation-View-171C2C?style=for-the-badge&logo=googleslides&logoColor=white)](#)
+[![Presentation](https://img.shields.io/badge/Presentation-View-171C2C?style=for-the-badge&logo=googleslides&logoColor=white)](https://www.figma.com/design/e7Ah4e7X7zo2uCqNeIpS5i/Sard-show?node-id=0-1)
 
 </div>
 
