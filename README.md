@@ -41,11 +41,6 @@ The app addresses the challenge of **content overload** and the difficulty of fi
 
 ---
 
-## 🗺️ Project at a Glance
-
-<img src="assets/infographic.jpg" alt="Sard project infographic: problem, solution, core features, architecture, tech stack, timeline, outcomes and future enhancements" width="100%">
-
----
 
 ## 🔗 Links
 
