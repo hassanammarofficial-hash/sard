@@ -7,7 +7,7 @@
 **AI-powered discovery for Arabic knowledge content — books and podcasts, matched to you.**
 
 ![Graduation project](https://img.shields.io/badge/Graduation_Project-Rwaad_Egypt-FF501B?style=flat-square)
-![Mobile app](https://img.shields.io/badge/UX%2FUI-Mobile_app-171C2C?style=flat-square)
+![Mobile app and web](https://img.shields.io/badge/UX%2FUI-Mobile_app_%26_Web-171C2C?style=flat-square)
 ![AI-powered](https://img.shields.io/badge/AI-Powered-2E90FA?style=flat-square)
 ![Arabic content](https://img.shields.io/badge/Content-Arabic-12B76A?style=flat-square)
 
