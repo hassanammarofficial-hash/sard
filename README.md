@@ -58,7 +58,7 @@ The app addresses the challenge of **content overload** and the difficulty of fi
 | 🎨 | [Figma Design File](https://www.figma.com/design/e7Ah4e7X7zo2uCqNeIpS5i/Sard-show?node-id=0-1) | Design system, wireframes and high-fidelity screens |
 | 📱 | [Interactive Prototype](#) | Clickable end-to-end prototype |
 | 🌐 | [Landing Page](#) | Sard's marketing landing page |
-| 🎬 | [Presentation](https://www.figma.com/design/e7Ah4e7X7zo2uCqNeIpS5i/Sard-show?node-id=0-1) | Project presentation |
+| 🎬 | [Presentation](https://sard-presentation.pages.dev/) | Project presentation |
 
 ---
 
