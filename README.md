@@ -92,7 +92,20 @@ Sard covers the end-to-end product design process, starting from defining the vi
 
 ## 📅 Project Timeline
 
-**Started:** 20 September 2026
+**Started:** 20 September 2026 &nbsp;·&nbsp; **Finished:** 21 November 2026 &nbsp;·&nbsp; **10 weeks from idea to prototype**
+
+| Week | Phase | Tasks |
+|:---:|---|---|
+| 1 | Discover | Project planning · Market research |
+| 2 | Market research | Competitor analysis · SWOT analysis |
+| 3 | User research | User interviews · Survey |
+| 4 | User research | Empathy map · Persona creation |
+| 5 | User research | User journey map · User flow |
+| 6 | Structure | Information architecture · Wireframing |
+| 7 | Branding | Brand identity · Design system |
+| 8 | UI design | Mobile app UI · Web UI |
+| 9 | Prototype & launch | Prototype & audio · Landing page |
+| 10 | Wrap-up | Case study · Final review |
 
 ---
 
