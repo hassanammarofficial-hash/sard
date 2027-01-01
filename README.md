@@ -60,7 +60,7 @@ The app addresses the challenge of **content overload** and the difficulty of fi
 | 🖥️ | [Web Prototype](https://www.figma.com/proto/e7Ah4e7X7zo2uCqNeIpS5i/Sard-show?node-id=41-29075&t=MJ1S0wkelsPXGngm-0&scaling=min-zoom&content-scaling=fixed&page-id=33%3A7518) | Clickable desktop web prototype |
 | 🌐 | [Landing Page](https://sard-app.pages.dev/) | Sard's marketing landing page |
 | 🎬 | [Presentation](https://sard-presentation.pages.dev/) | Project presentation |
-| ▶️ | [Demo Video](https://drive.google.com/file/d/177ND8vKEJnerpl5j1H0xfqxbHKRAHPF8/view?usp=sharing) | Marketing demo video (about 2 minutes) |
+| ▶️ | [Demo Video](https://drive.google.com/file/d/177ND8vKEJnerpl5j1H0xfqxbHKRAHPF8/view?usp=sharing) | Marketing demo video |
 
 ---
 
